@@ -1,0 +1,8 @@
+{
+  "name": "soltan-zehn-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multilingual Sultan Mind puzzle game starter",
+  "scripts": {"start": "node server/index.js"},
+  "dependencies": {"better-sqlite3": "^11.8.1", "express": "^4.21.2"}
+}

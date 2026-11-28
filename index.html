@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#182b48"><meta name="description" content="سلطان ذهن؛ بازی فکری سه‌زبانه">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg">
+<title>سلطان ذهن</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="crown">👑</div><h1>سلطان ذهن</h1><p id="tagline">باهوش‌ترین‌ها پادشاه می‌شوند</p>
+<div class="stats"><span>🪙 <b id="coins">100</b></span><span>⭐ <b id="score">0</b></span><span>مرحله <b id="level">1</b></span></div></header>
+<main>
+<section class="toolbar"><label for="language" id="languageLabel">🌐 انتخاب زبان</label><select id="language"><option value="fa">🇮🇷 فارسی</option><option value="ar">🇮🇶 العربية</option><option value="en">🇬🇧 English</option></select></section>
+<nav><button class="active" data-view="game" id="navGame">🧠 بازی</button><button data-view="shop" id="navShop">🪙 فروشگاه</button><button data-view="profile" id="navProfile">👤 پروفایل</button></nav>
+<section id="game" class="card"><div class="row"><b id="challenge">چالش ذهنی</b><span id="counter">سؤال ۱ از ۱۰</span></div><div class="progress"><i id="progress"></i></div><h2 id="question"></h2><div id="answers"></div><p id="feedback" aria-live="polite">با دقت فکر کن!</p><div class="row actions"><button class="gold" id="hint">💡 راهنمایی · ۱۰ سکه</button><button id="next" disabled>سؤال بعدی ←</button></div></section>
+<section id="shop" class="card hidden"><h2 id="shopTitle">فروشگاه سکه</h2><p id="shopText">خرید واقعی هنوز فعال نیست. بسته‌های زیر فقط نمونه نمایشی هستند.</p><div class="packs"><div>۱۰۰ سکه <small>قیمت نمونه</small></div><div>۵۰۰ سکه <small>قیمت نمونه</small></div><div>۱۰۰۰ سکه <small>قیمت نمونه</small></div></div><p class="notice">برای جلوگیری از پرداخت ناامن، خرید واقعی تا اتصال درگاه و تأیید سرور غیرفعال است.</p></section>
+<section id="profile" class="card hidden"><h2 id="profileTitle">پروفایل بازیکن</h2><label for="username" id="nameLabel">نام بازیکن</label><input id="username" maxlength="24" placeholder="نام خود را وارد کنید"><button id="saveName" class="gold">ذخیره نام</button><p id="profileMessage"></p></section>
+<p class="foot">نسخه آزمایشی سلطان ذهن · ۰.۱</p>
+</main><script src="/app.js"></script>
+</body></html>
